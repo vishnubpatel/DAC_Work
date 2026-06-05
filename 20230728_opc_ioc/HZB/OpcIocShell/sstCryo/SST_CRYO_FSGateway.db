@@ -1,0 +1,2492 @@
+#READ -R %M
+record(ai,"SST_CRYO_HRL_CMS_I") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.CMS_I")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")        
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_CMS_O") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.CMS_O")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G1_AVG") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G1_AVG")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G1_MAX") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G1_MAX")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G1_MIN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G1_MIN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_G2_AVG") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G2_AVG")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G2_MAX") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G2_MAX")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G2_MIN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G2_MIN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G3_AVG") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G1_AVG")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G3_MAX") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G3_MAX")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G3_MIN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G3_MIN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G4_1_O") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G4_1_O")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_G4_1_I") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.G4_1_I")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_LN2_AVG") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_AVG")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_MAX") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_MAX")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_MIN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_MIN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_PT020") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT020")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT021") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT021")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT030") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT030")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT031") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT031")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT032") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT032")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT033") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT033")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT040") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT040")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT041") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.PT041")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE020") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE020")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE021") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE021")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE030") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE030")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE031") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE031")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE040") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE040")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE041") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE041")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE032") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE032")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE033") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.TE033")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_CFS_CURRENT") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.CFS_CURRENT")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LHE_HDR_L") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.LHE_HDR_L")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_LT607_LT") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.lt607_litre")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(bi,"SST_CRYO_HRL_cryo_TF_FAIL") {
+        field(DTYP,"opc")
+        field(INP,"@11 IFDCS.CRYO_TF_FAIL")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+record(bi,"SST_CRYO_HRL_CFS_OK") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.CFS_OK")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+############
+##############
+record(bi,"SST_CRYO_HRL_FSL393") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_FSL393")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PSL_AIR") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_PSL_AIR")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PSL374") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_PSL374")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_QN_PF") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_QN_PF")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_QN_TF") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_QN_TF")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_TSH309") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_TSH309")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_TSH331") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_TSH331")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_CB_440V") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_CB_440V")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_CB_220V") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_CB_220V")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_CB_24VAC") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_CB_24VAC")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PB_STOP") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_PB_STOP")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PB_EMERG") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_PB_EMERG")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FAULT409") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_FAULT409")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_CL_TSL") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDI_CL_TSL")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_CC409_DO") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_CC409_DO")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_EV420") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_EV420")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_EV421") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_EV421")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_EV428C") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_EV428C")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+
+record(bi,"SST_CRYO_HRL_EV528A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_EV528A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV318") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV318")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV320") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV320")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV325") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV325")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV329") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV329")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV332") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV332")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV333") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV333")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV356") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV356")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV360") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV360")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV361") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV361")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_SPARE2") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_SPARE2")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV366") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV366")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV345") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV345")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV373") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV373")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV375") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV375")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV381") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV381")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV383") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV383")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV384") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV384")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV424") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV424")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV426") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV426")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV439") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV439")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV448") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV448")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV468") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV468")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV493") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV493")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV584A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV584A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV584B") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV584B")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV584C") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_FV584C")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_KM309") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_KM309")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_KM385") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_KM385")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_P370") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_P370")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_P371") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_P371")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_P376") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_P376")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PV344") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_PV344")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_RH601_DO") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_RH601_DO")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_V_FAULT") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_V_FAULT")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_V_RUN") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_V_RUN")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_V_STOP") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_V_STOP")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_CFS_RVDO") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CBDO_CFS_RVDO")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FSL767") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_FSL767")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PSH739") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_PSH739")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_ZSL730") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_ZSL730")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_ZSH730") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_ZSH730")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_N2_10PPM") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_N2_10PPM")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_N2_1PPM") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_N2_1PPM")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PB_EMERG") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_PB_EMERG")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_PSL_AIR") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_PSL_AIR")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_N2_OK") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_N2_OK")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_UPS_220V") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_UPS_220V")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_EP_24V") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_EP_24V")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_EP_220V") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DI_EP_220V")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV707") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV707")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV708") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV708")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV714A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV714A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV714B") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV714B")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV730") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV730")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV737") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV737")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV738") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV738")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV740") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV740")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV731") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV731")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV732") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV732")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV733") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV733")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV734") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV734")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV718A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV718A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV718B") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV718B")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV721A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV721A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV721B") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV721B")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV745") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV745")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV746") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV746")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV749") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV749")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV751") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV751")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV724A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV724A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV724B") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV724B")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV725A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV725A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV725B") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV725B")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_FV765") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_FV765")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_RH762") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_RH762")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_V_FAULT") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_V_FAULT")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_V_ON") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PURI_DO_V_ON")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Value at BI in")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_Circuit_A") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.Circuit_A")
+        field(SCAN,"I/O Intr")
+        field(DESC,"BI circuit A")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_bit") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.bit")
+        field(SCAN,"I/O Intr")
+        field(DESC,"BI bit")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+
+
+##############
+
+
+############################
+record(ai,"SST_CRYO_HRL_CFS_VAC") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.M_CFS_BA")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"5E-4")
+	field(HSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_CFS_HDR_LEVEL") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.LHE_HDR_L")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(LOW,"25")
+	field(LSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_TF_P_T4") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.TF_P_T4")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"6.5")
+	field(HSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_TF_N_T4") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.TF_N_T4")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"6.5")
+	field(HSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_TF_P_FT") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.TF_P_FT")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(LOW,"0.4")
+	field(LSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_TF_N_FT") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.TF_N_FT")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(LOW,"0.4")
+	field(LSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_PF3U_P_T4") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.PF3U_P_T4")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"6.5")
+	field(HSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_PF3U_N_T4") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.PF3U_N_T4")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"6.5")
+	field(HSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_PF3L_P_T4") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.PF3L_P_T4")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"6.5")
+	field(HSV,"MAJOR")
+}
+record(ai,"SST_CRYO_HRL_PF3L_N_T4") {
+        field(DTYP,"opc")
+        field(INP,"@11 CFS.PF3L_N_T4")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(HIGH,"6.5")
+	field(HSV,"MAJOR")
+}
+record(bi,"SST_CRYO_HRL_Cryo_Air") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.F3_INST_AIR")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(OSV,"MAJOR")
+	field(ZSV, "NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_Cryo_Power") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.F1_ELEC")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_Cryo_Child_Water") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.F2_WATER")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+record(bi,"SST_CRYO_HRL_Cryo_plant_fail") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.CBDO_V_FAULT")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+	field(OSV,"MAJOR")
+	field(ZSV,"NO_ALARM")
+}
+
+##############
+record(ai,"SST_CRYO_HRL_AE316") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ae316")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_AE364") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ae364")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_AE380") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ae380")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_DPT411") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.dpt411")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_DPT419") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.dpt419")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_DPT433") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.dpt433")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LT449") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.lt449")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LT607") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.lt607")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_PT353") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt353")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT396") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt396")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_PT419") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt419")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT522A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt522a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT522B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt522b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT522C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt522c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT523A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt523a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT523B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt523b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT523C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt523c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT524A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt524a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT524B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt524b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT524C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt524c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT525A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt525a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT525B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt525b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT525C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt525c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT526A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt526a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT526B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt526b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT526C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt526c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT554A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt554a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT554B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt554b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT554C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt554c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT605") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt605")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PTscms") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ptscms")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+record(ai,"SST_CRYO_HRL_ST410") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.st410")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_ST540A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.st540a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_ST540B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.st540b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_ST540C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.st540c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE347") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te347")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE419A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te419a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE419B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te419b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE425") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te425")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE441") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te441")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE450A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te450a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE450B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te450b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE451A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te451a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE451B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te451b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE455") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te455")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE457") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te457")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE462") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te462")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE463") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te463")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE476") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te476")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE479") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te479")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE487") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te487")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE555A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te555a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE555B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te555B")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE555C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te555c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE606") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te606")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT031") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt031")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT545A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt545a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT545B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt545b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT545C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt545c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_WT601") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.wt601")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PIC218") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pic218")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PCV223") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pcv223")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_CC409") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.cc409")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV335") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv335")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV337") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv337")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV420") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv420")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV421") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv421")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV428A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv428a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV428C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv428c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV432") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv432")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV435") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv435")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV436") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv436")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV443") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv443")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV444") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv444")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV445") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv445")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV446") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv446")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV447") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv447")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_RH601") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.rh601")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TO_CURRENT") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.to_current")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_cl_flow") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.cl_flow")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT419") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt419")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT450") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt450")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT451") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt451")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FT419") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ft419")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT338") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt338")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PUR_STMT") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pur_stmt")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT706") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt706")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE727") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te727")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT747") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt747")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE709") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te709")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE710") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te710")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE711") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te711")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE713") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te713")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_DPT742") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.dpt742")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE720") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te720")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE723A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te723a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE723B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te723b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TE743") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.te743")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT715A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt715a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT715B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt715b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV703") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv703")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV735") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv735")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FCV741") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.fcv741")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TCV720A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tcv720a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TCV720B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tcv720b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_AT_GN2_1") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.at_gn2_1")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_AT_GN2_2") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.at_gn2_2")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_AT_GN2_3") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.at_gn2_3")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PUR_WT") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pur_wt")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_AE750") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ae750")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_CUR_PPM") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.CURRENT_PPM")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PUR_PPM") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.PURIF_PPM")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PURI_H2O_DP") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.PURI_H2O_DP")
+        field(SCAN,"1 second")
+        field(DESC,"AI Purier H2O_DP")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PURI_H2O_DP_751") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.PURI_H2O_DP_751")
+        field(SCAN,"1 second")
+        field(DESC,"AI Purier H2O_DP_751")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PURI_N2_ANALY") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.PURI_N2_ANALY")
+        field(SCAN,"1 second")
+        field(DESC,"AI Purier N2 ANALY")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT214") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt214")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT255") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt255")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT257") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt257")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT218") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt218")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT230") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt230")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT233") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt233")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_FT238") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.ft238")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PCV225") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pcv225")
+        field(SCAN,"1 second")
+        field(DESC,"AI PCV225")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PCV229") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pcv229")
+        field(SCAN,"1 second")
+        field(DESC,"AI PCV225")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_AL_OIL") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.al_oil")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_F_OIL") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.f_oil")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LSH213") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.lsh213")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LSH216") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.lsh216")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LSH221") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.lsh221")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_ZT151A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.zt151a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_JT198A") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.jt198a")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_ZT151B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.zt151b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")        
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_JT198B") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.jt198b")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_ZT151C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.zt151c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_JT198C") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.jt198c")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_TT184") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.tt184")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT183") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.pt183")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")       
+        field(PINI,"1")
+}
+
+
+#################
+record(ai,"SST_CRYO_HRL_LHe_Day") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.LHe_Day")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LHe_Hour") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.LHe_Hour")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LHe_Minute") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.LHe_Minute")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LHe_Second") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.LHe_Second")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LHe_Month") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.LHe_Month")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LHe_Year") {
+        field(DTYP,"opc")
+        field(INP,"@11 LHE.LHe_Year")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+

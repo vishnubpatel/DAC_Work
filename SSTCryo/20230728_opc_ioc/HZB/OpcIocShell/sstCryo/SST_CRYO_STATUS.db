@@ -1,0 +1,230 @@
+#READ -R %M
+#####STATUS############
+record(bi,"SST_CRYO_HRL_RUN_ORDER") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.RUN_ORDER")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Start Plant command")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_VAC") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.VAC")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Start Insulation Vacuum Pump")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_LN2") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.LN2")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Run with Precooling")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_RINS_ORD") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.RINS_ORD")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Rinsing Cold Box Circuit Command")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_REG_AIR") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.REG_AIR")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Air Regeneration of Cold Box Command")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_REG_W") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.REG_W")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Water Regeneration Cold Box Command")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_TA_B_EN") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.TA_B_EN")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Turbine A and B Start Authorization")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_TC_EN") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.TC_EN")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Turbine C Authorization")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_CC409_EN") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CC409_EN")
+        field(SCAN,"I/O Intr")
+        field(DESC,"CC409 Start authorization")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_DP_MOD") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.DP_MOD")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Double Phase Mode for SCMS")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_CC_MOD") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.CC_MOD")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Cold Circulation Mode for SCMS")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_OFF_MOD") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.OFF_MOD")
+        field(SCAN,"I/O Intr")
+        field(DESC,"SCMS mode used")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_PRECOM") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.PRECOM")
+        field(SCAN,"I/O Intr")
+        field(DESC,"SCMS Precommissioning Mode")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_WARM_UP") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.WARM_UP")
+        field(SCAN,"I/O Intr")
+        field(DESC,"SCMS Warm Up Command")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_QUENCHOK") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.QUENCHOK")
+        field(SCAN,"I/O Intr")
+        field(DESC,"End of Quench")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_TA_B_RES") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.TA_B_RES")
+        field(SCAN,"I/O Intr")
+        field(DESC,"TA/TB Reset Order")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_TC_RESET") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.TC_RESET")
+        field(SCAN,"I/O Intr")
+        field(DESC,"TC Reset Order")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_RUN_PUR") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.RUN_PUR")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Run On-line Purifier")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_RUN_NORM") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.RUN_NORM")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Normal Mode Command for Purifier")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_RUN_RECO") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.RUN_RECO")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Normal Mode Command for Purifier")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_REGE_PUR") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.REGE_PUR")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Regeneration Command by Operator")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_DEFR_PUR") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.DEFR_PUR")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Defrigeration Command by Operator")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_RUN_CP") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.RUN_CP")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Start Compressor Unit Alone Demand")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_STP_CP") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.STP_CP")
+        field(SCAN,"I/O Intr")
+        field(DESC,"Stop Compressor Unit")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+record(bi,"SST_CRYO_HRL_bit-PLC-SCADA") {
+        field(DTYP,"opc")
+        field(INP,"@12 LHE.bit-PLC-SCADA")
+        field(SCAN,"I/O Intr")
+        field(DESC,"BI Cold BoxPLC SCADA communication")
+        field(PINI,"1")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+}
+
+#####STATUS############
+

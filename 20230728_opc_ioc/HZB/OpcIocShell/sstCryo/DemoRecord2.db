@@ -1,0 +1,27 @@
+record(ai,"TEST:ai") {
+        field(DTYP,"opc")
+#       OPC variable increment.R4 is connected to OPC group with ID 2
+        field(INP,"2 increment.R4")
+        field(SCAN,"I/O Intr")
+        field(DESC,"value at analog in")
+#       TSE=0  => EPICSTIME=SYSTEMTIME
+#       TSE=-2 => EPICSTIME=OPC-SERVER-TIME
+        field(TSE,"-2")
+#       PINI=0 UDF INVALID until OPC server updates value
+#       PINI=1 value will be read and UDF gets VALID
+        field(PINI,"1")
+}
+
+record(ao,"TEST:ao") {
+        field(DTYP,"opc")
+#       OPC variable IOP.static.R4 is connected to OPC group with ID 3
+        field(OUT,"3 IOP.static.R4")
+        field(SCAN,"I/O Intr")
+        field(DESC,"value at analog out")
+#       TSE=0  => EPICSTIME=SYSTEMTIME
+#       TSE=-2 => EPICSTIME=OPC-SERVER-TIME
+        field(TSE,"-2")
+#       PINI=0 UDF INVALID until OPC server updates value
+#       PINI=1 value will be read and UDF gets VALID
+        field(PINI,"1")
+}

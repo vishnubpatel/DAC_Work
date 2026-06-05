@@ -1,0 +1,220 @@
+#READ -R %M
+####################LN2###########
+record(ai,"SST_CRYO_HRL_LN2_Final_volume") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.Final_volume")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Initail_volume") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.Initail_volume")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Day") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_Day")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Hour") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_Hour")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Minute") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_Minute")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Second") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_Second")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Month") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_Month")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LN2_Year") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LN2_Year")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PCV101_MAN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PCV101_MAN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PCV102_MAN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PCV102_MAN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PCV103_MAN") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PCV103_MAN")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT101") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PT101_R")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT102") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PT102")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_PT103") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PT103")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VT101") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VT101")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VT102") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VT102")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VT103") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VT103")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VENT101") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VENT101")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VENT102") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VENT102")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VENT103")
+ {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VENT103")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_VAPORISOR_TIME1") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.VAPORISOR_TIME1")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LT101") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LT101")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LT102") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LT102")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+record(ai,"SST_CRYO_HRL_LT103") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.LT103")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(PINI,"1")
+}
+
+#######BI###
+record(bi,"SST_CRYO_HRL_PV101") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PV101")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+record(bi,"SST_CRYO_HRL_PV102") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PV102")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+record(bi,"SST_CRYO_HRL_PV103") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.PV103")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+record(bi,"SST_CRYO_HRL_SOV101_SCADA") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.SOV101_SCADA")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+record(bi,"SST_CRYO_HRL_SOV102_SCADA") {
+        field(DTYP,"opc")
+        field(INP,"@11 LN2.SOV102_SCADA")
+        field(SCAN,"1 second")
+        field(DESC,"Value at analog in")
+        field(ONAM,"1")
+        field(ZNAM,"0")
+        field(PINI,"1")
+}
+
+####################LN2###########
